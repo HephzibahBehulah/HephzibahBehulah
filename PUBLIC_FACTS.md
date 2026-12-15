@@ -17,3 +17,11 @@ This profile publishes professional facts and course titles, not private records
 The existing profile.jpg is unchanged (SHA256 recorded in generate.py). Its character portrait preserves the existing square crop, glyph geometry and tonal polarity. New circuit framing, typography and five vector pictograms are original profile graphics. The official corporate JPEG was copied byte-for-byte from hb-design-system/assets/corporate/hephzibah-behulah-official.jpg in HephzibahBehulahHQ/HephzibahBehulahHQ-Brand-Rules, SHA256 409c401be5189b80593797cbaf00a3a42a91ab8c0645e3648ff91205b47d4c95. Corporate navy/gold/ivory/blue and the five brand accents follow that repository’s tokens.
 
 The generated SVGs work without scripts, external fonts, remote statistics, image services or runtime dependencies on the brand repository. Light/dark and mobile artwork are selected with GitHub-supported picture markup. This is GitHub profile artwork and Markdown, not a separately deployed product or website.
+
+## Public CV, résumé and film
+
+The owner expanded the task to a public CV, résumé and portfolio. profile_data.json contains only selected public professional facts. The detailed two-page CV and concise one-page résumé are tagged, selectable-text PDFs; documents/CV.md provides a text alternative. Earlier University of Lagos internship dates/tasks are from the privately reviewed CV. These are historical experience, not a current position.
+
+The original20-second silent profile film uses the existing portrait, verified career/learning story and a recorded correlation-heatmap output from the owner’s public loan-approval notebook. The source commit and cell index are in profile_data.json. No employer footage, stock footage, synthesized face, fabricated metrics, soundtrack or paid AI service is used. It is an introduction to the owner and selected work, not a video claiming live model execution. The animated GIF is a GitHub-compatible preview; MP4 and VTT are linked for playback/download and captions.
+
+Eight ReDI certificate PDFs were rechecked across the complete labelled threads and a broader relevant certificate search: four courses and four workshops. The remaining labelled email is a ReDI Connect welcome email. The owner accepted this count; no credential totals were inflated.

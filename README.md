@@ -23,6 +23,11 @@
   <a href="#about-me">About</a> · <a href="#selected-work">Projects</a> · <a href="#education--professional-learning">Education &amp; learning</a> · <a href="https://www.linkedin.com/in/isaacoluwoleadigun/">LinkedIn</a> · <a href="https://hephzibahbehulah.com/">Explore Hephzibah Behulah ↗</a>
 </p>
 
+<p align="center">
+  <strong><a href="./documents/Isaac-Oluwole-Adigun-CV.pdf">CV · PDF</a> · <a href="./documents/Isaac-Oluwole-Adigun-Resume.pdf">One-page résumé · PDF</a> · <a href="./media/profile-intro.mp4">Profile film · MP4</a></strong><br>
+  <sub><a href="./documents/CV.md">Accessible text CV</a> · <a href="./media/profile-intro.vtt">Film captions</a></sub>
+</p>
+
 ## About me
 
 I’m **Isaac**, an **Elektroniker für Automatisierungs- und Systemtechnik** based in Hamburg. I have worked at **[Centerline Design GmbH](https://centerlinedesign.eu/de/das-team/)** since **August 2022**, where the team page lists my work in **Installation & Electrics**.
@@ -32,6 +37,13 @@ My foundation is an **HND in Electrical and Electronics Engineering** from **Kwa
 I bring a practical electrical mindset to software: understand the system, trace the connections, test the assumptions and make the result useful. My continuing work spans **Python, data analysis, machine learning and cybersecurity learning**, supported by completed ReDI School courses and hands-on projects.
 
 **Observe → build → test → refine.** That is how I approach electrical work, experiments and the personal tools I build under **Hephzibah Behulah**.
+
+## A short introduction
+
+[![Watch my 20-second profile introduction: my portrait, electrical career, verified ReDI learning and genuine ML notebook output.](./media/profile-preview.gif)](./media/profile-intro.mp4)
+
+**[Watch / download the HD film](./media/profile-intro.mp4)** · [Captions](./media/profile-intro.vtt)<br>
+Original profile film using my existing portrait and recorded output from my published ML notebook. Silent, with on-screen text.
 
 ## Selected work
 

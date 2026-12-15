@@ -1,0 +1,110 @@
+{
+  "name": "Isaac Oluwole Adigun",
+  "headline": "Elektroniker für Automatisierungs- und Systemtechnik",
+  "location": "Hamburg, Germany",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/isaacoluwoleadigun/",
+    "github": "https://github.com/HephzibahBehulah",
+    "portfolio": "https://hephzibahbehulah.com/"
+  },
+  "summary": "Electrical professional with a foundation in Electrical and Electronics Engineering and practical experience in installation and maintenance. Building on that background through Python, data analytics, machine learning and defensive-security learning. Focused on useful tools, clear documentation and hands-on home-lab practice.",
+  "experience": [
+    {
+      "company": "Centerline Design GmbH",
+      "role": "Elektroniker · Installation & Electrics",
+      "dates": "August 2022 – Present",
+      "place": "Hamburg, Germany",
+      "details": [
+        "Electrical installation and maintenance.",
+        "Published team function: Installation and Elektrik."
+      ]
+    },
+    {
+      "company": "University of Lagos",
+      "role": "Electrical internship experience",
+      "dates": "2017 and 2021",
+      "place": "Nigeria",
+      "details": [
+        "Installation, maintenance and repair of electrical systems.",
+        "Reading wiring diagrams and blueprints; estimating installation work."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "name": "Higher National Diploma · Electrical and Electronics Engineering",
+      "institution": "Kwara State Polytechnic, Nigeria",
+      "dates": "2012–2019",
+      "note": ""
+    },
+    {
+      "name": "Cybersecurity studies · one year of BASc programme",
+      "institution": "IU International University of Applied Sciences",
+      "dates": "2025–2026",
+      "note": "Programme paused after one year to focus on personal development, independent learning and home-lab practice."
+    }
+  ],
+  "courses": [
+    {
+      "name": "Python Foundations",
+      "dates": "September–December 2024; certificate January 2025",
+      "focus": "Python, OOP, files, modules, Git/GitHub and HTTP/API interaction"
+    },
+    {
+      "name": "Data Analytics",
+      "dates": "March–June 2025",
+      "focus": "pandas, SQL, descriptive statistics, A/B testing, Seaborn and data storytelling"
+    },
+    {
+      "name": "Machine Learning / AI",
+      "dates": "September–December 2025",
+      "focus": "Regression, classification, clustering, dimensionality reduction and model evaluation"
+    },
+    {
+      "name": "Cybersecurity Beginners",
+      "dates": "September–December 2026",
+      "focus": "Networks, Linux, Windows concepts, OWASP, cryptography and defensive investigation fundamentals"
+    }
+  ],
+  "workshops": [
+    "AI for Software Engineering · October 2024",
+    "Agile Basics · October 2024",
+    "Agile Basics II / Scrum With LEGO · November 2024",
+    "Git and GitHub Collaboration · April 2025"
+  ],
+  "skills": {
+    "Electrical": "Installation, maintenance, troubleshooting, wiring diagrams and blueprints",
+    "Data and software": "Python, pandas, SQL, data modelling, visualization and Git/GitHub",
+    "Machine-learning study": "Classification, regression, data preparation and model evaluation",
+    "Security learning": "Networking, Linux, Windows fundamentals and defensive investigation"
+  },
+  "projects": [
+    {
+      "name": "Loan Approval · Six-Model ML Study",
+      "url": "https://github.com/HephzibahBehulah/ReDI2025_ML_Isaac_Loan_Approval_Project",
+      "description": "Classification study involving Logistic Regression, Decision Tree, Random Forest, XGBoost, LightGBM and CatBoost; data preparation, class imbalance and evaluation."
+    },
+    {
+      "name": "AdigunCabinLighting",
+      "url": "https://github.com/HephzibahBehulahHQ/AdigunCabinLighting",
+      "description": "Personal interactive RGBW cabin-lighting scenes, zones and transitions."
+    },
+    {
+      "name": "AdigunSimulator / AdigunPowerLab",
+      "url": "https://github.com/HephzibahBehulahHQ",
+      "description": "Personal electrical, electronics and energy-learning tools."
+    }
+  ],
+  "languages": [
+    "English",
+    "Yorùbá"
+  ],
+  "additional_training": "Sachkundiger für Blitz- und Überspannungsschutz — listed on professional profile.",
+  "figure": {
+    "source": "https://github.com/HephzibahBehulah/ReDI2025_ML_Isaac_Loan_Approval_Project",
+    "commit": "cc8294a02227acb2d0c5969275ad61958484c616",
+    "notebook": "ReDI2025_ML_Isaac_Loan_Approval_Project/ML_loan_approval_prediction_6_Models.ipynb",
+    "cell_index": 29,
+    "description": "Original recorded correlation-heatmap output; not a new experiment or a production lending claim."
+  }
+}

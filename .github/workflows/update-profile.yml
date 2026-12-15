@@ -25,8 +25,12 @@ jobs:
           python-version: '3.12'
       - name: Install pinned portrait renderer
         run: python -m pip install --disable-pip-version-check -r requirements.txt
+      - name: Install public document and media validation tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends poppler-utils ffmpeg
       - name: Test original-photo integrity, geometry and public profile contracts
-        run: python -m unittest -v test_generate.py
+        run: python -m unittest -v test_generate.py test_public_package.py
       - name: Confirm committed artwork matches the generator
         run: |
           python generate.py
