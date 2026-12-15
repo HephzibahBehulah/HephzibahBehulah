@@ -43,42 +43,76 @@ def image_to_ascii(dark=False):
 
 
 def make_svg(dark=False, mobile=False):
-    width, height = (600, 720) if mobile else (1200, 720)
-    palette = dict(bg="#07131d", panel="#0b1c29", ink="#e8f4f7", muted="#b6cbd4", cyan="#67e8f9", gold="#f2cd72", border="#294957") if dark else dict(bg="#f4f8fa", panel="#ffffff", ink="#102d3a", muted="#405d6a", cyan="#006779", gold="#795511", border="#b9ccd4")
-    p = palette
+    """GitHub-safe, self-contained artwork using the preserved character portrait."""
+    import base64
+    width, height = (600, 980) if mobile else (1200, 720)
+    p = dict(bg='#0B1220', panel='#101F30', ink='#F8FAFC', muted='#ADC4D7', cyan='#22D3EE', gold='#D4AF37', blue='#2563EB', border='#2A4055') if dark else dict(bg='#F8FAFC', panel='#FFFFFF', ink='#0B1220', muted='#43566A', cyan='#08788B', gold='#805D0B', blue='#2563EB', border='#C6D5E2')
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title description">',
-           '<title id="title">Hephzibah Behulah — ASCII portrait</title>',
-           '<desc id="description">A head-and-shoulders character portrait made from the original profile photograph. Electronics, automation, software, data and security.</desc>',
+           '<title id="title">Isaac Oluwole Adigun · Hephzibah Behulah</title>',
+           '<desc id="description">The existing profile portrait rendered in characters inside a circuit-inspired frame. Electrical installation at Centerline Design, software, data and security learning. Five Hephzibah Behulah brands.</desc>',
+           '<defs><linearGradient id="edge" x2="1" y2="1"><stop stop-color="#22D3EE"/><stop offset=".55" stop-color="#2563EB"/><stop offset="1" stop-color="#D4AF37"/></linearGradient>',
+           '<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="'+p['border']+'" stroke-width=".5"/></pattern>',
+           '<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6"/></filter></defs>',
            f'<rect width="{width}" height="{height}" rx="24" fill="{p["bg"]}"/>',
-           f'<rect x="12" y="12" width="{width-24}" height="{height-24}" rx="20" fill="{p["panel"]}" stroke="{p["border"]}"/>']
-    def text(x, y, value, size=20, color="ink", weight=400, mono=False):
-        family = "ui-monospace,Consolas,monospace" if mono else "system-ui,Segoe UI,sans-serif"
-        svg.append(f'<text x="{x}" y="{y}" font-family="{family}" font-size="{size}" font-weight="{weight}" fill="{p[color]}">{escape(value)}</text>')
-    text(32, 63, "HB", 28, "gold", 800, True)
-    text(94, 58, "Hephzibah Behulah", 29 if mobile else 32, weight=750)
-    text(94, 88, "ELECTRONICS → SYSTEMS", 13 if mobile else 15, "cyan", mono=True)
-    svg.append(f'<path d="M32 111 H{width-32}" stroke="{p["border"]}"/>')
-    px, py = ((73.2, 146) if mobile else (57.2, 176))
-    frame_x, frame_y = ((42, 122) if mobile else (26, 152))
-    svg.append(f'<rect x="{frame_x}" y="{frame_y}" width="516" height="500" rx="14" fill="{p["bg"]}" stroke="{p["border"]}"/>')
+           f'<rect x="12" y="12" width="{width-24}" height="{height-24}" rx="18" fill="url(#grid)" opacity=".38"/>']
+    def text(x, y, value, size=20, color='ink', weight=400, mono=False, spacing=None):
+        family = 'ui-monospace,Consolas,monospace' if mono else 'Segoe UI,Arial,sans-serif'
+        extra = f' letter-spacing="{spacing}"' if spacing is not None else ''
+        svg.append(f'<text x="{x}" y="{y}" font-family="{family}" font-size="{size}" font-weight="{weight}" fill="{p[color]}"{extra}>{escape(value)}</text>')
+    # The approved corporate file is embedded byte-for-byte, never replaced.
+    logo = base64.b64encode((ROOT/'assets/hb-official.jpg').read_bytes()).decode('ascii')
+    svg.append(f'<image x="28" y="24" width="90" height="54" preserveAspectRatio="xMidYMid meet" href="data:image/jpeg;base64,{logo}"/>')
+    text(138, 46, 'HEPHZIBAH BEHULAH', 15, 'gold', 750, spacing=2)
+    text(138, 74, 'ISAAC OLUWOLE ADIGUN', 21 if mobile else 25, weight=750)
+    svg.append(f'<path d="M28 100H{width-28}" stroke="{p["border"]}"/>')
+    frame_x, frame_y = (42, 136) if mobile else (28, 132)
+    frame_w, frame_h = 516, 486
+    outline = f'M{frame_x+20} {frame_y}H{frame_x+frame_w-36}L{frame_x+frame_w} {frame_y+36}V{frame_y+frame_h-20}L{frame_x+frame_w-20} {frame_y+frame_h}H{frame_x+36}L{frame_x} {frame_y+frame_h-36}V{frame_y+20}Z'
+    svg.append(f'<path d="{outline}" fill="{p["bg"]}" stroke="url(#edge)" stroke-width="2"/>')
+    if dark:
+        svg.append(f'<path d="{outline}" fill="none" stroke="url(#edge)" stroke-width="2" filter="url(#glow)" opacity=".65"/>')
+    px, py = frame_x+31.2, frame_y+25
     for index, row in enumerate(image_to_ascii(dark)):
         svg.append(f'<text x="{px}" y="{py+index*CELL_HEIGHT:.1f}" font-family="ui-monospace,Consolas,monospace" font-size="9" font-weight="600" fill="{p["cyan"] if dark else p["ink"]}" textLength="{ASCII_WIDTH*CELL_WIDTH:.1f}" lengthAdjust="spacingAndGlyphs" xml:space="preserve">{escape(row)}</text>')
+    for dx,dy in [(10,56),(frame_w-10,frame_h-56)]:
+        svg.append(f'<circle cx="{frame_x+dx}" cy="{frame_y+dy}" r="3" fill="{p["gold"]}"/>')
     if mobile:
-        text(42, 660, "Observe. Build. Test. Document.", 22, "ink", 650)
-        text(42, 692, "Engineering · software · data · security", 17, "muted")
+        x=42
+        text(x, 660, 'FROM CIRCUITS', 38, weight=800)
+        text(x, 708, 'TO INTELLIGENCE.', 38, 'cyan', 800)
+        text(x, 747, 'Installation & Electrics · Centerline Design', 18, 'muted')
+        text(x, 779, 'Python · Data · Machine Learning · Security', 17, 'muted')
+        text(x, 822, 'ENGINEERING ROOTS. DIGITAL HORIZONS.', 15, 'gold', 650, True)
     else:
-        text(600, 189, "FROM THE PHYSICAL LAYER UP", 15, "cyan", mono=True)
-        for y, line in [(252,"Electronics."),(308,"Automation."),(364,"Software & systems.")]:
-            text(600, y, line, 42, "ink", 750)
-        text(600, 418, "A practical path through electrical systems,", 20, "muted")
-        text(600, 450, "Python, data and cybersecurity learning.", 20, "muted")
-        svg.append(f'<path d="M600 480 H1148" stroke="{p["border"]}"/>')
-        text(600, 526, "OBSERVE → BUILD → TEST", 21, "gold", 650, True)
-        text(600, 567, "Projects, experiments and continuing learning.", 19, "muted")
-        text(600, 610, "Explore the public tools in the links below.", 19, "ink")
-        text(32, 688, "hephzibahbehulah.com", 13, "muted", mono=True)
+        x=590
+        text(x, 157, 'ENGINEERING / SOFTWARE / DATA / SECURITY', 12, 'cyan', 600, True, 1)
+        text(x, 226, 'FROM CIRCUITS', 48, weight=800)
+        text(x, 286, 'TO INTELLIGENCE.', 48, 'cyan', 800)
+        text(x, 334, 'Installation & Electrics · Centerline Design', 20, 'muted')
+        text(x, 369, 'An electrical foundation. A digital direction.', 20, 'muted')
+        svg.append(f'<path d="M{x} 400H1150" stroke="{p["border"]}"/>')
+        text(x, 437, 'LEARNING THAT BECOMES PRACTICE', 13, 'gold', 700, True, .8)
+        for bx, by, title, year in [(590,458,'Python Foundations','2024'),(878,458,'Data Analytics','2025'),(590,518,'Machine Learning / AI','2025'),(878,518,'Cybersecurity Beginners','2026')]:
+            svg.append(f'<rect x="{bx}" y="{by}" width="270" height="46" rx="8" fill="{p["panel"]}" stroke="{p["border"]}"/>')
+            text(bx+12, by+20, title, 15, weight=650)
+            text(bx+12, by+36, 'ReDI School · '+year, 11, 'muted', mono=True)
+        text(x, 607, 'OBSERVE → BUILD → TEST → REFINE', 17, 'ink', 650, True)
+    # Five official brands, with deliberately drawn functional pictograms.
+    brands=[('Elektroniker','#22D3EE'),('Trading','#22C55E'),('AI','#A78BFA'),('Evangelist','#D4AF37'),('Politics','#F97316')]
+    y=866 if mobile else 650
+    for i,(name,accent) in enumerate(brands):
+        col=i%3 if mobile else i
+        row=i//3 if mobile else 0
+        bx=(30+col*184) if mobile else (28+i*232)
+        by=y+row*48
+        bw=172 if mobile else 216
+        svg.append(f'<rect x="{bx}" y="{by}" width="{bw}" height="36" rx="7" fill="{p["panel"]}" stroke="{accent}" stroke-opacity=".7"/>')
+        ix,iy=bx+12,by+9
+        shapes=[f'<path d="M{ix+10} {iy}l-9 10h7l-4 9 13-13h-8z"/>',f'<path d="M{ix} {iy}v18h20m-17-5 5-6 5 3 6-10" fill="none"/>',f'<rect x="{ix}" y="{iy+4}" width="19" height="14" rx="3" fill="none"/><path d="M{ix+9} {iy}v4m-5 6h2m5 0h2" fill="none"/>',f'<path d="M{ix+9} {iy}v19m-6-13h12" fill="none"/>',f'<path d="M{ix} {iy+5}l10-5 10 5zM{ix} {iy+19}h20M{ix+4} {iy+8}v9M{ix+10} {iy+8}v9M{ix+16} {iy+8}v9" fill="none"/>']
+        svg.append(f'<g fill="{accent}" stroke="{accent}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{shapes[i]}</g>')
+        text(bx+42,by+24,name,16,'ink',650)
     svg.append('</svg>')
-    return "\n".join(svg) + "\n"
+    return '\n'.join(svg)+'\n'
 
 
 def main():
