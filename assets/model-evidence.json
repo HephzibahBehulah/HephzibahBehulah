@@ -1,0 +1,115 @@
+{
+  "source": {
+    "source": "https://github.com/HephzibahBehulah/ReDI2025_ML_Isaac_Loan_Approval_Project",
+    "commit": "cc8294a02227acb2d0c5969275ad61958484c616",
+    "notebook": "ReDI2025_ML_Isaac_Loan_Approval_Project/ML_loan_approval_prediction_6_Models.ipynb",
+    "cell_index": 29,
+    "description": "Original recorded correlation-heatmap output; not a new experiment or a production lending claim."
+  },
+  "cells": [
+    37,
+    40,
+    44,
+    47,
+    50,
+    53
+  ],
+  "models": [
+    {
+      "name": "Logistic Regression",
+      "accuracy": 90.54,
+      "recall": 16.72,
+      "precision": 72.14,
+      "confusion_matrix": [
+        [
+          177543,
+          1361
+        ],
+        [
+          17552,
+          3524
+        ]
+      ]
+    },
+    {
+      "name": "Decision Tree",
+      "accuracy": 80.5,
+      "recall": 65.88,
+      "precision": 30.39,
+      "confusion_matrix": [
+        [
+          147097,
+          31807
+        ],
+        [
+          7191,
+          13885
+        ]
+      ]
+    },
+    {
+      "name": "Random Forest",
+      "accuracy": 80.1,
+      "recall": 69.43,
+      "precision": 30.49,
+      "confusion_matrix": [
+        [
+          145545,
+          33359
+        ],
+        [
+          6442,
+          14634
+        ]
+      ]
+    },
+    {
+      "name": "XGBoost",
+      "accuracy": 78.28,
+      "recall": 72.38,
+      "precision": 28.85,
+      "confusion_matrix": [
+        [
+          141287,
+          37617
+        ],
+        [
+          5822,
+          15254
+        ]
+      ]
+    },
+    {
+      "name": "LightGBM",
+      "accuracy": 78.14,
+      "recall": 72.42,
+      "precision": 28.71,
+      "confusion_matrix": [
+        [
+          140998,
+          37906
+        ],
+        [
+          5812,
+          15264
+        ]
+      ]
+    },
+    {
+      "name": "CatBoost",
+      "accuracy": 78.1,
+      "recall": 72.48,
+      "precision": 28.67,
+      "confusion_matrix": [
+        [
+          140907,
+          37997
+        ],
+        [
+          5800,
+          15276
+        ]
+      ]
+    }
+  ]
+}

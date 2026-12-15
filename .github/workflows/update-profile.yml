@@ -30,7 +30,7 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends poppler-utils ffmpeg
       - name: Test original-photo integrity, geometry and public profile contracts
-        run: python -m unittest -v test_generate.py test_public_package.py
+        run: python -m unittest -v test_generate.py test_public_package.py test_portfolio.py
       - name: Confirm committed artwork matches the generator
         run: |
           python generate.py

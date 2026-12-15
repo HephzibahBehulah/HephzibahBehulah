@@ -27,3 +27,13 @@ The original20-second silent profile film uses the existing portrait, verified c
 Eight ReDI certificate PDFs were rechecked across the complete labelled threads and a broader relevant certificate search: four courses and four workshops. The remaining labelled email is a ReDI Connect welcome email. The owner accepted this count; no credential totals were inflated.
 
 Selected-work targets were checked for public access. Public product pages are used where the underlying source repository is private; private source URLs are not advertised to visitors.
+
+## Gold evidence edition
+
+Eight PNG certificate excerpts in assets/credentials were rasterized from the owner-provided ReDI PDFs and cropped above signatures and institutional footers. Original PDFs, email metadata and private source paths are excluded. Course/workshop wording is preserved; these images are excerpts, not replacements.
+
+The interactive ML comparison derives accuracy, class-1 recall and class-1 precision from saved notebook confusion matrices at the pinned commit in assets/model-evidence.json. Recorded output, not a new experiment. Class labels are deliberately neutral because notebook comments conflict.
+
+CabinLighting case describes the pinned public source at fa4ec0490a196bb548f4007681c0e37aad21c556. No claim of live hardware, employer endorsement or certification.
+
+The portfolio film records this portfolio’s actual browser controls: model metrics, credential filtering and original certificate inspection.
