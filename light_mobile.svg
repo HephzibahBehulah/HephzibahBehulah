@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="980" viewBox="0 0 600 980" role="img" aria-labelledby="title description">
 <title id="title">Isaac Oluwole Adigun · Hephzibah Behulah</title>
 <desc id="description">The existing profile portrait rendered in characters inside a circuit-inspired frame. Electrical installation at Centerline Design, software, data and security learning. Five Hephzibah Behulah brands.</desc>
-<defs><linearGradient id="edge" x2="1" y2="1"><stop stop-color="#22D3EE"/><stop offset=".55" stop-color="#2563EB"/><stop offset="1" stop-color="#D4AF37"/></linearGradient>
+<defs><linearGradient id="edge" x2="1" y2="1"><stop stop-color="#E5C46E"/><stop offset=".55" stop-color="#2563EB"/><stop offset="1" stop-color="#D4AF37"/></linearGradient>
 <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#C6D5E2" stroke-width=".5"/></pattern>
 <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6"/></filter></defs>
 <rect width="600" height="980" rx="24" fill="#F8FAFC"/>
@@ -58,7 +58,7 @@
 <circle cx="52" cy="192" r="3" fill="#805D0B"/>
 <circle cx="548" cy="566" r="3" fill="#805D0B"/>
 <text x="42" y="660" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" fill="#0B1220">FROM CIRCUITS</text>
-<text x="42" y="708" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" fill="#08788B">TO INTELLIGENCE.</text>
+<text x="42" y="708" font-family="Segoe UI,Arial,sans-serif" font-size="38" font-weight="800" fill="#78570D">TO INTELLIGENCE.</text>
 <text x="42" y="747" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#43566A">Installation &amp; Electrics · Centerline Design</text>
 <text x="42" y="779" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#43566A">Python · Data · Machine Learning · Security</text>
 <text x="42" y="822" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="650" fill="#805D0B">ENGINEERING ROOTS. DIGITAL HORIZONS.</text>

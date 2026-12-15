@@ -46,11 +46,11 @@ def make_svg(dark=False, mobile=False):
     """GitHub-safe, self-contained artwork using the preserved character portrait."""
     import base64
     width, height = (600, 980) if mobile else (1200, 720)
-    p = dict(bg='#0B1220', panel='#101F30', ink='#F8FAFC', muted='#ADC4D7', cyan='#22D3EE', gold='#D4AF37', blue='#2563EB', border='#2A4055') if dark else dict(bg='#F8FAFC', panel='#FFFFFF', ink='#0B1220', muted='#43566A', cyan='#08788B', gold='#805D0B', blue='#2563EB', border='#C6D5E2')
+    p = dict(bg='#0B1220', panel='#101F30', ink='#F8FAFC', muted='#ADC4D7', cyan='#E5C46E', gold='#D4AF37', blue='#2563EB', border='#2A4055') if dark else dict(bg='#F8FAFC', panel='#FFFFFF', ink='#0B1220', muted='#43566A', cyan='#78570D', gold='#805D0B', blue='#2563EB', border='#C6D5E2')
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title description">',
            '<title id="title">Isaac Oluwole Adigun · Hephzibah Behulah</title>',
            '<desc id="description">The existing profile portrait rendered in characters inside a circuit-inspired frame. Electrical installation at Centerline Design, software, data and security learning. Five Hephzibah Behulah brands.</desc>',
-           '<defs><linearGradient id="edge" x2="1" y2="1"><stop stop-color="#22D3EE"/><stop offset=".55" stop-color="#2563EB"/><stop offset="1" stop-color="#D4AF37"/></linearGradient>',
+           '<defs><linearGradient id="edge" x2="1" y2="1"><stop stop-color="#E5C46E"/><stop offset=".55" stop-color="#2563EB"/><stop offset="1" stop-color="#D4AF37"/></linearGradient>',
            '<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="'+p['border']+'" stroke-width=".5"/></pattern>',
            '<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6"/></filter></defs>',
            f'<rect width="{width}" height="{height}" rx="24" fill="{p["bg"]}"/>',

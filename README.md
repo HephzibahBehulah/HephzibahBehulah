@@ -1,3 +1,5 @@
+<p align="center"><a href="https://hephzibahbehulah.hephzibahbehulah.com/"><strong>EXPLORE THE GOLD EDITION · INTERACTIVE PORTFOLIO ↗</strong></a></p>
+
 <h1 align="center">Isaac Oluwole Adigun</h1>
 <p align="center"><strong>Engineering roots. Digital horizons.</strong><br>Elektroniker für Automatisierungs- und Systemtechnik · Software · Data · AI · Security</p>
 
@@ -106,3 +108,18 @@ My current focus is **personal development and practical home-lab learning**: ne
 **[LinkedIn](https://www.linkedin.com/in/isaacoluwoleadigun/)** · **[Hephzibah Behulah](https://hephzibahbehulah.com/)** · **[My GitHub work](https://github.com/HephzibahBehulah?tab=repositories)**
 
 <p align="center"><strong>⚡ Elektroniker · 📈 Trading · 🤖 AI · ✝️ Evangelist · 🏛️ Politics</strong><br><sub>Faith · Innovation · Intelligence · Leadership</sub></p>
+
+## Inspect my certificate evidence
+
+Eight original ReDI certificate excerpts, with signatures and document footers excluded.
+
+- [Python Foundations](assets/credentials/python.png)
+- [Data Analytics](assets/credentials/data.png)
+- [Machine Learning / AI](assets/credentials/ml.png)
+- [Cybersecurity Beginners](assets/credentials/cyber.png)
+- [AI for Software Engineering · October 2024](assets/credentials/ai-workshop.png)
+- [Agile Basics · October 2024](assets/credentials/agile.png)
+- [Agile Basics II / Scrum With LEGO · November 2024](assets/credentials/scrum.png)
+- [Git and GitHub Collaboration · April 2025](assets/credentials/git.png)
+
+[Explore the interactive six-model comparison, career timeline and searchable credential gallery](https://hephzibahbehulah.hephzibahbehulah.com/).
