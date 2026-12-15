@@ -51,8 +51,8 @@ Original profile film using my existing portrait and recorded output from my pub
 | --- | --- |
 | [Loan Approval · Six-Model ML Project](https://github.com/HephzibahBehulah/ReDI2025_ML_Isaac_Loan_Approval_Project) | A classification study covering data preparation, class imbalance and model evaluation. Logistic Regression, Decision Tree, Random Forest, XGBoost, LightGBM and CatBoost are the six project models. |
 | [AdigunCabinLighting](https://github.com/HephzibahBehulahHQ/AdigunCabinLighting) | Interactive RGBW cabin lighting scenes, zones and transitions. |
-| [AdigunSimulator](https://github.com/HephzibahBehulahHQ/AdigunSimulator) | Circuit, breadboard and electronics learning workspaces. |
-| [AdigunPowerLab](https://github.com/HephzibahBehulahHQ/AdigunPowerLab) | Electrical load, energy and calculation studies. |
+| [AdigunSimulator](https://adigunsimulator.hephzibahbehulah.com/) | Circuit, breadboard and electronics learning workspaces. |
+| [AdigunPowerLab](https://adigunpowerlab.hephzibahbehulah.com/) | Electrical load, energy and calculation studies. |
 | [AdigunMachineLearning](https://github.com/HephzibahBehulahHQ/AdigunMachineLearning) | A browser-based workspace for data and model experiments. |
 | [AdigunCyberSpace](https://github.com/HephzibahBehulahHQ/AdigunCyberSpace) | Defensive cyber learning, networking and practical exercises. |
 

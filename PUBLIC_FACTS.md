@@ -25,3 +25,5 @@ The owner expanded the task to a public CV, résumé and portfolio. profile_data
 The original20-second silent profile film uses the existing portrait, verified career/learning story and a recorded correlation-heatmap output from the owner’s public loan-approval notebook. The source commit and cell index are in profile_data.json. No employer footage, stock footage, synthesized face, fabricated metrics, soundtrack or paid AI service is used. It is an introduction to the owner and selected work, not a video claiming live model execution. The animated GIF is a GitHub-compatible preview; MP4 and VTT are linked for playback/download and captions.
 
 Eight ReDI certificate PDFs were rechecked across the complete labelled threads and a broader relevant certificate search: four courses and four workshops. The remaining labelled email is a ReDI Connect welcome email. The owner accepted this count; no credential totals were inflated.
+
+Selected-work targets were checked for public access. Public product pages are used where the underlying source repository is private; private source URLs are not advertised to visitors.
