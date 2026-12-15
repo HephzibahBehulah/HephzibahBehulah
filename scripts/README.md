@@ -15,3 +15,5 @@ GitHub supports pictures, Markdown links and animated GIFs in READMEs. The MP4 i
 ## Gold portfolio
 
 Run `python scripts/build_portfolio.py` for the standalone page and source-backed model comparison. Run `node scripts/test_portfolio.cjs` for browser interactions and responsive bounds (requires Playwright and Chromium). `node scripts/record_portfolio.cjs` records the real local UI, excluding account/email sessions. Certificate excerpt regeneration requires an owner-local source manifest passed to `prepare_credential_excerpts.py`; no private manifest belongs in Git. Preserve CNAME.
+
+`portrait-designs.js` provides 100 browser-rendered treatments from the original photo. The portfolio browser test checks all 100 outputs are distinct, navigation wraps, shuffle changes the design, PNG download works, and the original photo can be restored.

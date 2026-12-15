@@ -31,6 +31,8 @@ jobs:
           sudo apt-get install -y --no-install-recommends poppler-utils ffmpeg
       - name: Test original-photo integrity, geometry and public profile contracts
         run: python -m unittest -v test_generate.py test_public_package.py test_portfolio.py
+      - name: Check interactive portrait JavaScript
+        run: node --check portrait-designs.js
       - name: Confirm committed artwork matches the generator
         run: |
           python generate.py
