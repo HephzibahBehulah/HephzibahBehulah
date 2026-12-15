@@ -38,12 +38,13 @@ class PortraitTests(unittest.TestCase):
                 svg = generate.make_svg(dark, mobile)
                 self.assertEqual((generate.ROOT / name).read_text(), svg)
                 root = ET.fromstring(svg)
-                self.assertEqual(root.attrib['viewBox'], '0 0 600 720' if mobile else '0 0 1200 720')
+                self.assertEqual(root.attrib['viewBox'], '0 0 600 980' if mobile else '0 0 1200 720')
                 self.assertIsNotNone(root.find(namespace + 'title'))
                 self.assertIsNotNone(root.find(namespace + 'desc'))
                 self.assertEqual(len([node for node in root if node.get('textLength')]), generate.ASCII_HEIGHT)
                 self.assertNotIn('<script', svg)
-                self.assertNotIn('href=', svg)
+                self.assertNotIn('href="http', svg)
+                self.assertIn('href="data:image/jpeg;base64,', svg)
                 self.assertNotIn('PUBLIC REPOSITORIES', svg)
                 self.assertNotIn('FOLLOWERS', svg)
 
@@ -55,6 +56,16 @@ class PortraitTests(unittest.TestCase):
             self.assertIn('./' + image, source)
         for forbidden in ['github-readme-stats', 'skillicons.dev', 'mailto:', 'Hamburg, Germany', 'github.com/HephzibahBehulah/Water-Pump', 'raw.githubusercontent.com']:
             self.assertNotIn(forbidden, source)
+
+    def test_public_profile_preserves_qualification_and_privacy_boundaries(self):
+        source = (generate.ROOT / 'README.md').read_text()
+        self.assertIn('programme paused', source)
+        self.assertIn('August 2022', source)
+        self.assertIn('centerlinedesign.eu/de/das-team/', source)
+        for private in ['@gmail.com', 'Shanghaiallee', 'Profile.pdf', 'sediment://', 'attachment_id']:
+            self.assertNotIn(private, source)
+        self.assertEqual(hashlib.sha256((generate.ROOT / 'assets/hb-official.jpg').read_bytes()).hexdigest(),
+                         '409c401be5189b80593797cbaf00a3a42a91ab8c0645e3648ff91205b47d4c95')
 
     def test_generator_needs_no_network_or_token(self):
         source = (generate.ROOT / 'generate.py').read_text()
