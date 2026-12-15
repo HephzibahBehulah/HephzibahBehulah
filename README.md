@@ -109,6 +109,8 @@ My current focus is **personal development and practical home-lab learning**: ne
 
 <p align="center"><strong>⚡ Elektroniker · 📈 Trading · 🤖 AI · ✝️ Evangelist · 🏛️ Politics</strong><br><sub>Faith · Innovation · Intelligence · Leadership</sub></p>
 
+[Try 100 interactive portrait designs](https://hephzibahbehulah.hephzibahbehulah.com/#portrait): character art, dots, pixels and ten colour palettes, with original-photo restore and local PNG download.
+
 ## Inspect my certificate evidence
 
 Eight original ReDI certificate excerpts, with signatures and document footers excluded.

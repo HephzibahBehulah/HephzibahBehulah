@@ -37,3 +37,7 @@ The interactive ML comparison derives accuracy, class-1 recall and class-1 preci
 CabinLighting case describes the pinned public source at fa4ec0490a196bb548f4007681c0e37aad21c556. No claim of live hardware, employer endorsement or certification.
 
 The portfolio film records this portfolio’s actual browser controls: model metrics, credential filtering and original certificate inspection.
+
+## Interactive portrait designs
+
+The portrait gallery renders the unchanged original profile.jpg locally using ten visual techniques and ten palettes (100 combinations). It does not generate new identities or photographs. There is no model download, external rendering API or image upload. PNG export uses the current browser canvas.
