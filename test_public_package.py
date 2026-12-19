@@ -10,7 +10,10 @@ class PublicPackageTests(unittest.TestCase):
    self.assertRegex(info,r'Pages:\s+'+str(pages)+r'\b')
    self.assertRegex(info,r'Tagged:\s+yes')
    text=subprocess.check_output(['pdftotext',str(path),'-'],text=True)
-   for value in ['Isaac Oluwole Adigun','Centerline Design','Higher National Diploma','paused after one year','Python Foundations','Cybersecurity Beginners']:self.assertIn(value,text)
+   # PDF line wrapping can split a course title across two lines.
+   text=' '.join(text.split())
+   for value in ['Isaac Oluwole Adigun','Centerline Design','Higher National Diploma','IU International University','02/2025' if name=='CV' else 'Feb 2025','02/2026' if name=='CV' else 'Feb 2026','Forschungskonzept' if name=='CV' else 'research proposal','Python Foundations','Cybersecurity Beginners']:self.assertIn(value,text)
+   self.assertNotRegex(text.lower(),r'paused after|programme paused|basc|bachelor of applied science')
    for value in ['@gmail.com','Shanghaiallee','sediment://','attachment_id']:self.assertNotIn(value,text)
    self.assertNotRegex(text,r'\+49[\d\s]{6,}')
  def test_real_media_and_captions(self):
@@ -27,7 +30,11 @@ class PublicPackageTests(unittest.TestCase):
   d=json.loads((R/'profile_data.json').read_text())
   self.assertEqual(d['experience'][0]['company'],'Centerline Design GmbH')
   self.assertEqual(len(d['courses']),4);self.assertEqual(len(d['workshops']),4)
-  self.assertIn('paused',d['education'][1]['note'])
+  iu=d['education'][1]
+  self.assertEqual(iu['name'],'Cybersecurity studies')
+  self.assertEqual(iu['dates'],'Feb 2025 – Feb 2026')
+  self.assertIn('research proposal',iu['note'])
+  self.assertNotIn('paused',iu['note'])
   self.assertEqual(d['figure']['commit'],'cc8294a02227acb2d0c5969275ad61958484c616')
   with Image.open(R/'assets/loan-correlation.png') as im:im.verify()
   for path in set(re.findall(r'\./[\w./-]+\.(?:svg|pdf|mp4|gif|vtt|md)',(R/'README.md').read_text())):self.assertTrue((R/path).is_file(),path)
