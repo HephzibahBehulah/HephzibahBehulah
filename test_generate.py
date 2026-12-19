@@ -59,7 +59,10 @@ class PortraitTests(unittest.TestCase):
 
     def test_public_profile_preserves_qualification_and_privacy_boundaries(self):
         source = (generate.ROOT / 'README.md').read_text()
-        self.assertIn('programme paused', source)
+        self.assertIn('Cybersecurity studies', source)
+        self.assertIn('Feb 2025 – Feb 2026', source)
+        self.assertIn('research proposal', source)
+        self.assertNotIn('programme paused', source.lower())
         self.assertIn('August 2022', source)
         self.assertIn('centerlinedesign.eu/de/das-team/', source)
         for private in ['@gmail.com', 'Shanghaiallee', 'Profile.pdf', 'sediment://', 'attachment_id']:
