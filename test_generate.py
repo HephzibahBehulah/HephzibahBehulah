@@ -64,7 +64,8 @@ class PortraitTests(unittest.TestCase):
         self.assertIn('research proposal', source)
         self.assertNotIn('programme paused', source.lower())
         self.assertIn('August 2022', source)
-        self.assertIn('centerlinedesign.eu/de/das-team/', source)
+        self.assertIn('electrical installation and maintenance', source)
+        self.assertNotIn('/de/das-team/', source)
         for private in ['@gmail.com', 'Shanghaiallee', 'Profile.pdf', 'sediment://', 'attachment_id']:
             self.assertNotIn(private, source)
         self.assertEqual(hashlib.sha256((generate.ROOT / 'assets/hb-official.jpg').read_bytes()).hexdigest(),

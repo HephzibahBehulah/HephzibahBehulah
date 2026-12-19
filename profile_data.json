@@ -5,18 +5,17 @@
   "links": {
     "linkedin": "https://www.linkedin.com/in/isaacoluwoleadigun/",
     "github": "https://github.com/HephzibahBehulah",
-    "portfolio": "https://hephzibahbehulah.com/"
+    "portfolio": "https://hephzibahbehulah.hephzibahbehulah.com/",
+    "products": "https://hephzibahbehulah.com/"
   },
   "summary": "Electrical professional with a foundation in Electrical and Electronics Engineering and practical experience in installation and maintenance. Building on that background through Python, data analytics, machine learning and defensive-security learning. Focused on useful tools, clear documentation and hands-on home-lab practice.",
   "experience": [
     {
-      "company": "Centerline Design GmbH",
       "role": "Elektroniker · Installation & Electrics",
       "dates": "August 2022 – Present",
       "place": "Hamburg, Germany",
       "details": [
-        "Electrical installation and maintenance.",
-        "Published team function: Installation and Elektrik."
+        "Electrical installation and maintenance."
       ]
     },
     {

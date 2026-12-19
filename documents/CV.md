@@ -6,9 +6,9 @@ Hamburg, Deutschland · [LinkedIn](https://www.linkedin.com/in/isaacoluwoleadigu
 
 ## Berufserfahrung
 
-### Centerline Design GmbH · Hamburg · seit 08/2022
+### Elektroniker · Hamburg · seit 08/2022
 
-Elektroniker im Bereich Installation & Elektrik. Installation und Wartung elektrischer Anlagen.
+Installation und Wartung elektrischer Anlagen im Bereich Automatisierungs- und Systemtechnik.
 
 ### University of Lagos · Nigeria · 2017 und 2021
 

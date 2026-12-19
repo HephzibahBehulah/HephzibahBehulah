@@ -12,7 +12,7 @@ class PublicPackageTests(unittest.TestCase):
    text=subprocess.check_output(['pdftotext',str(path),'-'],text=True)
    # PDF line wrapping can split a course title across two lines.
    text=' '.join(text.split())
-   for value in ['Isaac Oluwole Adigun','Centerline Design','Higher National Diploma','IU International University','02/2025' if name=='CV' else 'Feb 2025','02/2026' if name=='CV' else 'Feb 2026','Forschungskonzept' if name=='CV' else 'research proposal','Python Foundations','Cybersecurity Beginners']:self.assertIn(value,text)
+   for value in ['Isaac Oluwole Adigun','Hamburg','Higher National Diploma','IU International University','02/2025' if name=='CV' else 'Feb 2025','02/2026' if name=='CV' else 'Feb 2026','Forschungskonzept' if name=='CV' else 'research proposal','Python Foundations','Cybersecurity Beginners']:self.assertIn(value,text)
    self.assertNotRegex(text.lower(),r'paused after|programme paused|basc|bachelor of applied science')
    for value in ['@gmail.com','Shanghaiallee','sediment://','attachment_id']:self.assertNotIn(value,text)
    self.assertNotRegex(text,r'\+49[\d\s]{6,}')
@@ -28,7 +28,9 @@ class PublicPackageTests(unittest.TestCase):
   captions=(R/'media/profile-intro.vtt').read_text();self.assertTrue(captions.startswith('WEBVTT'));self.assertIn('00:20.000',captions)
  def test_public_facts_and_local_asset_targets(self):
   d=json.loads((R/'profile_data.json').read_text())
-  self.assertEqual(d['experience'][0]['company'],'Centerline Design GmbH')
+  self.assertNotIn('company',d['experience'][0])
+  self.assertIn('Elektroniker',d['experience'][0]['role'])
+  self.assertNotIn('/de/das-team/',(R/'index.html').read_text())
   self.assertEqual(len(d['courses']),4);self.assertEqual(len(d['workshops']),4)
   iu=d['education'][1]
   self.assertEqual(iu['name'],'Cybersecurity studies')

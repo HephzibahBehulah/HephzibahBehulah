@@ -49,7 +49,7 @@ def make_svg(dark=False, mobile=False):
     p = dict(bg='#0B1220', panel='#101F30', ink='#F8FAFC', muted='#ADC4D7', cyan='#E5C46E', gold='#D4AF37', blue='#2563EB', border='#2A4055') if dark else dict(bg='#F8FAFC', panel='#FFFFFF', ink='#0B1220', muted='#43566A', cyan='#78570D', gold='#805D0B', blue='#2563EB', border='#C6D5E2')
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title description">',
            '<title id="title">Isaac Oluwole Adigun · Hephzibah Behulah</title>',
-           '<desc id="description">The existing profile portrait rendered in characters inside a circuit-inspired frame. Electrical installation at Centerline Design, software, data and security learning. Five Hephzibah Behulah brands.</desc>',
+           '<desc id="description">The existing profile portrait rendered in characters inside a circuit-inspired frame. Electrical installation and maintenance, software, data and security learning. Five Hephzibah Behulah brands.</desc>',
            '<defs><linearGradient id="edge" x2="1" y2="1"><stop stop-color="#E5C46E"/><stop offset=".55" stop-color="#2563EB"/><stop offset="1" stop-color="#D4AF37"/></linearGradient>',
            '<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="'+p['border']+'" stroke-width=".5"/></pattern>',
            '<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6"/></filter></defs>',
@@ -80,7 +80,7 @@ def make_svg(dark=False, mobile=False):
         x=42
         text(x, 660, 'FROM CIRCUITS', 38, weight=800)
         text(x, 708, 'TO INTELLIGENCE.', 38, 'cyan', 800)
-        text(x, 747, 'Installation & Electrics · Centerline Design', 18, 'muted')
+        text(x, 747, 'Installation & Electrics · Hamburg', 18, 'muted')
         text(x, 779, 'Python · Data · Machine Learning · Security', 17, 'muted')
         text(x, 822, 'ENGINEERING ROOTS. DIGITAL HORIZONS.', 15, 'gold', 650, True)
     else:
@@ -88,7 +88,7 @@ def make_svg(dark=False, mobile=False):
         text(x, 157, 'ENGINEERING / SOFTWARE / DATA / SECURITY', 12, 'cyan', 600, True, 1)
         text(x, 226, 'FROM CIRCUITS', 48, weight=800)
         text(x, 286, 'TO INTELLIGENCE.', 48, 'cyan', 800)
-        text(x, 334, 'Installation & Electrics · Centerline Design', 20, 'muted')
+        text(x, 334, 'Installation & Electrics · Hamburg', 20, 'muted')
         text(x, 369, 'An electrical foundation. A digital direction.', 20, 'muted')
         svg.append(f'<path d="M{x} 400H1150" stroke="{p["border"]}"/>')
         text(x, 437, 'LEARNING THAT BECOMES PRACTICE', 13, 'gold', 700, True, .8)
