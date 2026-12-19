@@ -1,12 +1,13 @@
 import json,unittest
 from pathlib import Path
 from html.parser import HTMLParser
+from urllib.parse import urlsplit
 R=Path(__file__).parent
 class Links(HTMLParser):
  def __init__(self):super().__init__();self.targets=[]
  def handle_starttag(self,tag,attrs):
   for k,v in attrs:
-   if k in ('href','src','poster') and v and not v.startswith(('https:','http:','#','data:')):self.targets.append(v)
+   if k in ('href','src','poster') and v and not v.startswith(('https:','http:','#','data:')):self.targets.append(urlsplit(v).path)
 class PortfolioTests(unittest.TestCase):
  def test_local_targets_and_evidence(self):
   s=(R/'index.html').read_text();p=Links();p.feed(s)
