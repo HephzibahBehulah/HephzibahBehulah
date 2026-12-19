@@ -2,58 +2,90 @@
 
 Elektroniker für Automatisierungs- und Systemtechnik
 
-Hamburg, Germany · https://www.linkedin.com/in/isaacoluwoleadigun/ · https://github.com/HephzibahBehulah
+Hamburg, Deutschland · [LinkedIn](https://www.linkedin.com/in/isaacoluwoleadigun/) · [GitHub](https://github.com/HephzibahBehulah) · [Portfolio](https://hephzibahbehulah.hephzibahbehulah.com/)
 
-## Profile
+## Berufserfahrung
 
-Electrical professional with a foundation in Electrical and Electronics Engineering and practical experience in installation and maintenance. Building on that background through Python, data analytics, machine learning and defensive-security learning. Focused on useful tools, clear documentation and hands-on home-lab practice.
+### Centerline Design GmbH · Hamburg · seit 08/2022
 
-## Experience
+Elektroniker im Bereich Installation & Elektrik. Installation und Wartung elektrischer Anlagen.
 
-### Elektroniker · Installation & Electrics · Centerline Design GmbH
-August 2022 – Present · Hamburg, Germany
+### University of Lagos · Nigeria · 2017 und 2021
 
-- Electrical installation and maintenance.
-- Published team function: Installation and Elektrik.
+In zwei Praktika installierte, wartete und reparierte ich elektrische Anlagen. Ich las Schalt- und Baupläne und schätzte den Aufwand für Installationsarbeiten.
 
-### Electrical internship experience · University of Lagos
-2017 and 2021 · Nigeria
+## Studium und Ausbildung
 
-- Installation, maintenance and repair of electrical systems.
-- Reading wiring diagrams and blueprints; estimating installation work.
+### IU International University of Applied Sciences · 02/2025 – 02/2026
 
-## Education
+Studienfach Cybersecurity. Im Modul „Introduction to Academic Work“ erarbeitete ich ein Forschungskonzept zum Einsatz von KI bei der Erkennung von Bedrohungen und der Reaktion auf Sicherheitsvorfälle.
 
-- **Higher National Diploma · Electrical and Electronics Engineering** · Kwara State Polytechnic, Nigeria · 2012–2019
-- **Cybersecurity studies · one year of BASc programme** · IU International University of Applied Sciences · 2025–2026. Programme paused after one year to focus on personal development, independent learning and home-lab practice.
+Ich formulierte zwei Forschungsfragen zu Nutzen und Risiken und plante eine Kombination aus quantitativen und qualitativen Methoden.
 
-## ReDI School courses
+### Kwara State Polytechnic · Nigeria · 2012 – 2019
 
-- **Python Foundations** · September–December 2024; certificate January 2025. Python, OOP, files, modules, Git/GitHub and HTTP/API interaction
-- **Data Analytics** · March–June 2025. pandas, SQL, descriptive statistics, A/B testing, Seaborn and data storytelling
-- **Machine Learning / AI** · September–December 2025. Regression, classification, clustering, dimensionality reduction and model evaluation
-- **Cybersecurity Beginners** · September–December 2026. Networks, Linux, Windows concepts, OWASP, cryptography and defensive investigation fundamentals
+Higher National Diploma (HND) in Electrical and Electronics Engineering · Upper Credit
 
-## Workshops
+## Fachqualifikationen
 
-- AI for Software Engineering · October 2024
-- Agile Basics · October 2024
-- Agile Basics II / Scrum With LEGO · November 2024
-- Git and GitHub Collaboration · April 2025
+### IBM · Cybersecurity Fundamentals · 06/2026
 
-## Selected personal projects
+### EBZ – Elektro-Bildungs-Zentrum · 09/2023
 
-- [Loan Approval · Six-Model ML Study](https://github.com/HephzibahBehulah/ReDI2025_ML_Isaac_Loan_Approval_Project): Classification study involving Logistic Regression, Decision Tree, Random Forest, XGBoost, LightGBM and CatBoost; data preparation, class imbalance and evaluation.
-- [AdigunCabinLighting](https://github.com/HephzibahBehulahHQ/AdigunCabinLighting): Personal interactive RGBW cabin-lighting scenes, zones and transitions.
-- [AdigunSimulator / AdigunPowerLab](https://github.com/HephzibahBehulahHQ): Personal electrical, electronics and energy-learning tools.
+Sachkundiger für Blitz- und Überspannungsschutz
 
-## Technical focus
+## Fachkenntnisse
 
-- **Electrical:** Installation, maintenance, troubleshooting, wiring diagrams and blueprints
-- **Data and software:** Python, pandas, SQL, data modelling, visualization and Git/GitHub
-- **Machine-learning study:** Classification, regression, data preparation and model evaluation
-- **Security learning:** Networking, Linux, Windows fundamentals and defensive investigation
+Elektrotechnik · Installation, Wartung, Fehlersuche und Lesen von Schaltplänen
 
-## Additional training
+Datenanalyse · Python, pandas, SQL, Seaborn und statistische Tests
 
-Sachkundiger für Blitz- und Überspannungsschutz — listed on professional profile.
+Entwicklung · Git, GitHub, objektorientierte Programmierung und HTTP-Schnittstellen
+
+## Sprachen
+
+Englisch und Yorùbá
+
+## Eigene Projekte
+
+### [AdigunCabinLighting · RGBW-Lichtsimulation](https://adiguncabinlighting.hephzibahbehulah.com/studio)
+
+Im Browser lassen sich Lichtzonen für eine Kabine definieren und Übergänge zwischen Szenen in 2D und 3D prüfen. Die Simulation speichert Szenen lokal.
+
+### [AdigunPowerLab · Last- und Energieberechnung](https://adigunpowerlab.hephzibahbehulah.com/)
+
+Das Werkzeug verknüpft elektrische Lasten mit dem Energiebedarf und den geschätzten Kosten.
+
+### [Kreditentscheidungen · Vergleich von sechs Modellen](https://github.com/HephzibahBehulah/ReDI2025_ML_Isaac_Loan_Approval_Project)
+
+Ich bereitete die Daten in Python auf und verglich sechs Klassifikationsmodelle. Bei der Auswertung betrachtete ich insbesondere, wie zuverlässig die Modelle abgelehnte Anträge erkannten.
+
+### [Alle 24 Projekte im Überblick](https://hephzibahbehulah.hephzibahbehulah.com/#products)
+
+## ReDI School of Digital Integration · Hamburg
+
+### Cybersecurity Beginners · 09/2026 – 12/2026
+
+Netzwerksicherheit, TCP/IP, Linux-Werkzeuge, Windows-Ereignisprotokolle und Active Directory.
+
+### Machine Learning / AI · 09/2025 – 12/2025
+
+Regression, Klassifikation, Clustering und Bewertung von Modellen mit Python.
+
+### Data Analytics (hybrid) · 03/2025 – 06/2025
+
+Im Abschlussprojekt bereinigte ich Daten und präsentierte die Ergebnisse. Der Kurs umfasste außerdem SQL, pandas, A/B-Tests und Datenvisualisierung mit Seaborn.
+
+### Python Foundations · 09/2024 – 12/2024
+
+Funktionen, Klassen, Dateien, Module und API-Aufrufe. Teilnahmebescheinigung vom Januar 2025.
+
+## Workshops der ReDI School
+
+### Git and GitHub Collaboration · 04.04.2025
+
+### Agile Basics II · Scrum With LEGO · 22.11.2024
+
+### Agile Basics · 25.10.2024
+
+### AI for Software Engineering · 11.10.2024

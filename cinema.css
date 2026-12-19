@@ -65,3 +65,25 @@ header { flex-wrap:wrap; }
   main { overflow-wrap:anywhere; }
 }
 body.light #cinema { --gold:#ffe7a7; }
+
+.identities { display:flex; flex-wrap:wrap; align-items:center; gap:4px 8px; }
+.identities button,.reel button { background:none; border:none; font:inherit; color:white; padding:6px; text-shadow:0 1px 5px #000; }
+.identities button { background:#04101f66; }
+.identities button[aria-pressed=true],.identities button:hover,.reel button:hover { color:#ffdf8d; background:#0b1528e6; }
+.reel { position:absolute; bottom:max(90px,calc(env(safe-area-inset-bottom) + 68px)); display:flex; align-items:center; background:#061120db; border:1px solid #ffffff47; border-radius:28px; padding:0 5px; max-width:94vw; font:600 13px/1.3 Arial; }
+.reel button:not(#film-title) { font:26px Arial; width:44px; height:44px; }
+#scenes { max-height:90svh; overflow:auto; }
+#cinema .entry { background:#08111ebd; }
+@media(max-width:550px){.identities { justify-content:center; gap:3px; } .identities button { padding:5px; } }
+@media(max-height:490px){body:is(:not(:has(:target)),:has(#cinema:target)) #cinema { min-height:460px; padding-bottom:156px; }}
+
+#watch { position:absolute; right:4%; top:3%; padding:7px 12px; font-size:13px; color:white; background:#051525cc; border:1px solid #ffffff50; }
+body.viewing:has(#cinema:target) #backdrop,body.viewing:not(:has(:target)) #backdrop { object-fit:contain; height:calc(100svh - 120px); top:50px; }
+body.viewing #cinema :is(.entry,.dock,.identities,.credit) { display:none; }
+body.viewing #cinema .reel { bottom:14px; }
+body.viewing:is(:not(:has(:target)),:has(#cinema:target))::before { background:transparent; }
+body.viewing #watch { top:8px; }
+@media(max-width:740px){#watch {top:18%;right:auto} .viewing #watch {top:8px} }
+@media(max-height:500px){#watch{top:72px} .viewing #watch {top:8px} }
+
+body:not(.viewing) #reel-play {display:none}

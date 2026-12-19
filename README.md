@@ -26,15 +26,15 @@
 </p>
 
 <p align="center">
-  <strong><a href="./documents/Isaac-Oluwole-Adigun-CV.pdf">CV · PDF</a> · <a href="./documents/Isaac-Oluwole-Adigun-Resume.pdf">One-page résumé · PDF</a> · <a href="./media/profile-intro.mp4">Profile film · MP4</a></strong><br>
-  <sub><a href="./documents/CV.md">Accessible text CV</a> · <a href="./media/profile-intro.vtt">Film captions</a></sub>
+  <strong><a href="./documents/Isaac-Oluwole-Adigun-CV.pdf">Lebenslauf · Deutsch · PDF</a> · <a href="./documents/Isaac-Oluwole-Adigun-Resume.pdf">Résumé · English · PDF</a> · <a href="./media/profile-intro.mp4">Profile film · MP4</a></strong><br>
+  <sub><a href="./documents/CV.md">Lebenslauf · Text</a> · <a href="./documents/Resume.md">Résumé · Text</a> · <a href="./media/profile-intro.vtt">Film captions</a></sub>
 </p>
 
 ## About me
 
 I’m **Isaac**, an **Elektroniker für Automatisierungs- und Systemtechnik** based in Hamburg. I have worked at **[Centerline Design GmbH](https://centerlinedesign.eu/de/das-team/)** since **August 2022**, where the team page lists my work in **Installation & Electrics**.
 
-My foundation is an **HND in Electrical and Electronics Engineering** from **Kwara State Polytechnic, Nigeria**, complemented by **one year of cybersecurity studies at IU International University of Applied Sciences** and continued learning at **ReDI School of Digital Integration**. I then paused the IU programme to focus on **personal development, independent learning and home-lab practice**.
+I earned a **Higher National Diploma in Electrical and Electronics Engineering** at **Kwara State Polytechnic, Nigeria**. At **IU International University of Applied Sciences**, I wrote a research proposal on AI in threat detection and incident response. My coursework at **ReDI School Hamburg** included Python, data analytics, machine learning and cybersecurity.
 
 I bring a practical electrical mindset to software: understand the system, trace the connections, test the assumptions and make the result useful. My continuing work spans **Python, data analysis, machine learning and cybersecurity learning**, supported by completed ReDI School courses and hands-on projects.
 
@@ -65,7 +65,7 @@ Original profile film using my existing portrait and recorded output from my pub
 | Education | Institution | Period listed on LinkedIn |
 | --- | --- | --- |
 | **Higher National Diploma · Electrical and Electronics Engineering** | Kwara State Polytechnic, Nigeria | 2012–2019 |
-| **Cybersecurity studies · one year; programme paused** | IU International University of Applied Sciences | 2025–2026 |
+| **Cybersecurity studies** | IU International University of Applied Sciences | Feb 2025 – Feb 2026 |
 
 **Additional qualification listed on LinkedIn:** Sachkundiger für Blitz- und Überspannungsschutz (lightning and surge protection).
 
