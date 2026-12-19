@@ -19,7 +19,7 @@
 
 ## About me
 
-I’m Isaac. I’ve worked in Installation & Electrics at [Centerline Design GmbH](https://centerlinedesign.eu/de/das-team/) in Hamburg since **August 2022**. My work includes electrical installation and maintenance.
+I’m Isaac, an Elektroniker für Automatisierungs- und Systemtechnik based in Hamburg. Since **August 2022**, I’ve worked on electrical installation and maintenance.
 
 ## Five sides of my work
 
@@ -107,11 +107,11 @@ Each title opens an excerpt from my certificate.
 
 <p align="center">
   <picture>
-    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./dark_mobile.svg?v=3">
-    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="./light_mobile.svg?v=3">
-    <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg?v=3">
-    <img src="./light_mode.svg?v=3" width="1200" alt="Isaac Oluwole Adigun — character portrait in a circuit frame.">
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./dark_mobile.svg?v=4">
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="./light_mobile.svg?v=4">
+    <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg?v=4">
+    <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg?v=4">
+    <img src="./light_mode.svg?v=4" width="1200" alt="Isaac Oluwole Adigun — character portrait in a circuit frame.">
   </picture>
 </p>
 

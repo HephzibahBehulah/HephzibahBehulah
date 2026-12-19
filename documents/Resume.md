@@ -6,9 +6,9 @@ Hamburg, Germany · [LinkedIn](https://www.linkedin.com/in/isaacoluwoleadigun/) 
 
 ## Work experience
 
-### Centerline Design GmbH · Hamburg, Germany · Aug 2022 – Present
+### Electronics Technician · Hamburg, Germany · Aug 2022 – Present
 
-Electronics technician, Installation & Electrics. Install and maintain electrical systems.
+Install and maintain electrical systems in an automation and systems engineering role.
 
 ### University of Lagos · Nigeria · 2017 and 2021
 
