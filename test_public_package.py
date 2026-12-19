@@ -10,6 +10,8 @@ class PublicPackageTests(unittest.TestCase):
    self.assertRegex(info,r'Pages:\s+'+str(pages)+r'\b')
    self.assertRegex(info,r'Tagged:\s+yes')
    text=subprocess.check_output(['pdftotext',str(path),'-'],text=True)
+   # PDF line wrapping can split a course title across two lines.
+   text=' '.join(text.split())
    for value in ['Isaac Oluwole Adigun','Centerline Design','Higher National Diploma','IU International University','02/2025' if name=='CV' else 'Feb 2025','02/2026' if name=='CV' else 'Feb 2026','Forschungskonzept' if name=='CV' else 'research proposal','Python Foundations','Cybersecurity Beginners']:self.assertIn(value,text)
    self.assertNotRegex(text.lower(),r'paused after|programme paused|basc|bachelor of applied science')
    for value in ['@gmail.com','Shanghaiallee','sediment://','attachment_id']:self.assertNotIn(value,text)
