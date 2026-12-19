@@ -1,22 +1,11 @@
-<h1 align="center">Isaac Oluwole Adigun</h1>
-<p align="center"><strong>Elektroniker für Automatisierungs- und Systemtechnik</strong> · Hamburg</p>
+<a href="https://hephzibahbehulah.hephzibahbehulah.com/"><img width="100%" src="./media/showcase/isaac.gif" alt="Isaac Oluwole Adigun · Elektroniker für Automatisierungs- und Systemtechnik · Hamburg · Enter my portfolio"></a>
 
 <p align="center">
-  <a href="https://hephzibahbehulah.com/brands/elektroniker">⚡ Elektroniker</a> ·
-  <a href="https://hephzibahbehulah.com/brands/trading">📈 Trading</a> ·
-  <a href="https://hephzibahbehulah.com/brands/ai">🤖 AI</a> ·
-  <a href="https://hephzibahbehulah.com/brands/evangelist">✝️ Evangelist</a> ·
-  <a href="https://hephzibahbehulah.com/brands/politics">🏛️ Politics</a>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./dark_mobile.svg?v=3">
-    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="./light_mobile.svg?v=3">
-    <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg?v=3">
-    <img src="./light_mode.svg?v=3" width="1200" alt="Isaac Oluwole Adigun — character portrait in a circuit frame.">
-  </picture>
+  <a href="https://hephzibahbehulah.com/brands/elektroniker">⚡&nbsp;Elektroniker</a> ·
+  <a href="https://hephzibahbehulah.com/brands/trading">📈&nbsp;Trading</a> ·
+  <a href="https://hephzibahbehulah.com/brands/ai">🤖&nbsp;AI</a> ·
+  <a href="https://hephzibahbehulah.com/brands/evangelist">✝️&nbsp;Evangelist</a> ·
+  <a href="https://hephzibahbehulah.com/brands/politics">🏛️&nbsp;Politics</a>
 </p>
 
 <p align="center">
@@ -24,15 +13,35 @@
 </p>
 
 <p align="center">
-  <strong><a href="./documents/Isaac-Oluwole-Adigun-CV.pdf">Lebenslauf · Deutsch · PDF</a> · <a href="./documents/Isaac-Oluwole-Adigun-Resume.pdf">Résumé · English · PDF</a> · <a href="./media/profile-intro.mp4">Profile film · MP4</a></strong><br>
-  <sub><a href="./documents/CV.md">Lebenslauf · Text</a> · <a href="./documents/Resume.md">Résumé · Text</a> · <a href="./media/profile-intro.vtt">Film captions</a></sub>
+  <strong><a href="./documents/Isaac-Oluwole-Adigun-CV.pdf">Lebenslauf&nbsp;·&nbsp;DE</a> · <a href="./documents/Isaac-Oluwole-Adigun-Resume.pdf">Résumé&nbsp;·&nbsp;EN</a> · <a href="./media/profile-intro.mp4">Film&nbsp;·&nbsp;MP4</a></strong><br>
+  <sub><a href="./documents/CV.md">Lebenslauf&nbsp;·&nbsp;Text</a> · <a href="./documents/Resume.md">Résumé&nbsp;·&nbsp;Text</a> · <a href="./media/profile-intro.vtt">Film&nbsp;captions</a></sub>
 </p>
 
 ## About me
 
 I’m Isaac. I’ve worked in Installation & Electrics at [Centerline Design GmbH](https://centerlinedesign.eu/de/das-team/) in Hamburg since **August 2022**. My work includes electrical installation and maintenance.
 
-I also build browser tools for questions I encounter in electrical work. How does a change in load affect energy costs? How do different lighting zones interact during a cabin scene transition? My projects let you change the inputs and see what happens.
+## Five sides of my work
+
+<a href="https://hephzibahbehulah.com/brands/elektroniker"><img width="100%" src="./media/showcase/elektroniker.gif" alt="Electrical engineering — RGBW lights changing across a simulated aircraft cabin"></a>
+
+In [AdigunCabinLighting](https://adiguncabinlighting.hephzibahbehulah.com/studio), I can change the color of a single zone and preview how it affects the whole cabin.
+
+<a href="https://hephzibahbehulah.com/brands/trading"><img width="100%" src="./media/showcase/trading.gif" alt="Trading — A simulated price chart unfolding in Market Duel"></a>
+
+Market Duel turns a simulated price chart into a decision game. Watch how the line changes as the next part of the session is revealed.
+
+<a href="https://hephzibahbehulah.com/brands/ai"><img width="100%" src="./media/showcase/ai.gif" alt="AI — A fitted line changing against observations in the data lab"></a>
+
+In [AdigunMachineLearning](https://adigunmachinelearning.hephzibahbehulah.com/), fit a model to synthetic data and compare its predictions with observations it hasn’t seen.
+
+<a href="https://hephzibahbehulah.com/brands/evangelist"><img width="100%" src="./media/showcase/evangelist.gif" alt="Evangelist — A multilingual chapter opening in AdigunBible"></a>
+
+[AdigunBible](https://adigunbible.hephzibahbehulah.com/) brings multilingual Scripture into one reading view. [Adigun-AiBible](https://adigun-aibible.hephzibahbehulah.com/) lets readers compare editions and keep private study notes.
+
+<a href="https://hephzibahbehulah.com/brands/politics"><img width="100%" src="./media/showcase/politics.gif" alt="Politics — A camera moving through the columns of Open Square"></a>
+
+Open Square uses a virtual public space to introduce the politics section of my portfolio.
 
 ## Selected work
 
@@ -87,8 +96,25 @@ Each title opens an excerpt from my certificate.
 
 </details>
 
-## A short introduction
+## Portrait and film
 
 [![Watch my 20-second introduction covering electrical work, ReDI training and my loan approval project.](./media/profile-preview.gif)](./media/profile-intro.mp4)
 
 [Watch with captions](https://hephzibahbehulah.hephzibahbehulah.com/#intro) · [Explore 34 films](https://hephzibahbehulah.hephzibahbehulah.com/) · [Connect on LinkedIn](https://www.linkedin.com/in/isaacoluwoleadigun/) · [Hephzibah Behulah](https://hephzibahbehulah.com/)
+
+<details>
+<summary>View my character portrait in light or dark mode</summary>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./dark_mobile.svg?v=3">
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="./light_mobile.svg?v=3">
+    <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg?v=3">
+    <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg?v=3">
+    <img src="./light_mode.svg?v=3" width="1200" alt="Isaac Oluwole Adigun — character portrait in a circuit frame.">
+  </picture>
+</p>
+
+[Explore all 100 portrait designs](https://hephzibahbehulah.hephzibahbehulah.com/#portrait)
+
+</details>
