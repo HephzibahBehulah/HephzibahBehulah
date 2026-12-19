@@ -1,7 +1,5 @@
-<p align="center"><a href="https://hephzibahbehulah.hephzibahbehulah.com/"><strong>EXPLORE THE GOLD EDITION · INTERACTIVE PORTFOLIO ↗</strong></a></p>
-
 <h1 align="center">Isaac Oluwole Adigun</h1>
-<p align="center"><strong>Engineering roots. Digital horizons.</strong><br>Elektroniker für Automatisierungs- und Systemtechnik · Software · Data · AI · Security</p>
+<p align="center"><strong>Elektroniker für Automatisierungs- und Systemtechnik</strong> · Hamburg</p>
 
 <p align="center">
   <a href="https://hephzibahbehulah.com/brands/elektroniker">⚡ Elektroniker</a> ·
@@ -17,12 +15,12 @@
     <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="./light_mobile.svg?v=3">
     <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg?v=3">
     <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg?v=3">
-    <img src="./light_mode.svg?v=3" width="1200" alt="Isaac Oluwole Adigun — the existing portrait rendered in characters within a luminous circuit frame; engineering, software, data and security, with all five Hephzibah Behulah brands.">
+    <img src="./light_mode.svg?v=3" width="1200" alt="Isaac Oluwole Adigun — character portrait in a circuit frame.">
   </picture>
 </p>
 
 <p align="center">
-  <a href="#about-me">About</a> · <a href="#selected-work">Projects</a> · <a href="#education--professional-learning">Education &amp; learning</a> · <a href="https://www.linkedin.com/in/isaacoluwoleadigun/">LinkedIn</a> · <a href="https://hephzibahbehulah.com/">Explore Hephzibah Behulah ↗</a>
+  <strong><a href="https://hephzibahbehulah.hephzibahbehulah.com/">Enter my portfolio ↗</a></strong> · <a href="https://hephzibahbehulah.hephzibahbehulah.com/#products">24 products</a> · <a href="https://hephzibahbehulah.hephzibahbehulah.com/#credentials">Certificates</a> · <a href="https://www.linkedin.com/in/isaacoluwoleadigun/">LinkedIn</a>
 </p>
 
 <p align="center">
@@ -32,96 +30,65 @@
 
 ## About me
 
-I’m **Isaac**, an **Elektroniker für Automatisierungs- und Systemtechnik** based in Hamburg. I have worked at **[Centerline Design GmbH](https://centerlinedesign.eu/de/das-team/)** since **August 2022**, where the team page lists my work in **Installation & Electrics**.
+I’m Isaac. I’ve worked in Installation & Electrics at [Centerline Design GmbH](https://centerlinedesign.eu/de/das-team/) in Hamburg since **August 2022**. My work includes electrical installation and maintenance.
 
-I earned a **Higher National Diploma in Electrical and Electronics Engineering** at **Kwara State Polytechnic, Nigeria**. At **IU International University of Applied Sciences**, I wrote a research proposal on AI in threat detection and incident response. My coursework at **ReDI School Hamburg** included Python, data analytics, machine learning and cybersecurity.
-
-I bring a practical electrical mindset to software: understand the system, trace the connections, test the assumptions and make the result useful. My continuing work spans **Python, data analysis, machine learning and cybersecurity learning**, supported by completed ReDI School courses and hands-on projects.
-
-**Observe → build → test → refine.** That is how I approach electrical work, experiments and the personal tools I build under **Hephzibah Behulah**.
-
-## A short introduction
-
-[![Watch my 20-second profile introduction: my portrait, electrical career, verified ReDI learning and genuine ML notebook output.](./media/profile-preview.gif)](./media/profile-intro.mp4)
-
-**[Watch / download the HD film](./media/profile-intro.mp4)** · [Captions](./media/profile-intro.vtt)<br>
-Original profile film using my existing portrait and recorded output from my published ML notebook. Silent, with on-screen text.
+I also build browser tools for questions I encounter in electrical work. How does a change in load affect energy costs? How do different lighting zones interact during a cabin scene transition? My projects let you change the inputs and see what happens.
 
 ## Selected work
 
-| Project | What I’m exploring |
-| --- | --- |
-| [Loan Approval · Six-Model ML Project](https://github.com/HephzibahBehulah/ReDI2025_ML_Isaac_Loan_Approval_Project) | A classification study covering data preparation, class imbalance and model evaluation. Logistic Regression, Decision Tree, Random Forest, XGBoost, LightGBM and CatBoost are the six project models. |
-| [AdigunCabinLighting](https://github.com/HephzibahBehulahHQ/AdigunCabinLighting) | Interactive RGBW cabin lighting scenes, zones and transitions. |
-| [AdigunSimulator](https://adigunsimulator.hephzibahbehulah.com/) | Circuit, breadboard and electronics learning workspaces. |
-| [AdigunPowerLab](https://adigunpowerlab.hephzibahbehulah.com/) | Electrical load, energy and calculation studies. |
-| [AdigunMachineLearning](https://github.com/HephzibahBehulahHQ/AdigunMachineLearning) | A browser-based workspace for data and model experiments. |
-| [AdigunCyberSpace](https://github.com/HephzibahBehulahHQ/AdigunCyberSpace) | Defensive cyber learning, networking and practical exercises. |
-
-**[Explore the product collection →](https://hephzibahbehulah.com/products)** · **[Browse the organisation →](https://github.com/HephzibahBehulahHQ)**
-
-## Education & professional learning
-
-| Education | Institution | Period listed on LinkedIn |
+| Project | What you can try | Skills |
 | --- | --- | --- |
-| **Higher National Diploma · Electrical and Electronics Engineering** | Kwara State Polytechnic, Nigeria | 2012–2019 |
-| **Cybersecurity studies** | IU International University of Applied Sciences | Feb 2025 – Feb 2026 |
+| [AdigunCabinLighting](https://adiguncabinlighting.hephzibahbehulah.com/studio) | Set RGBW zones and preview cabin lighting transitions in 2D and 3D. | Lighting control · Simulation |
+| [AdigunPowerLab](https://adigunpowerlab.hephzibahbehulah.com/#/diagram) | Connect load calculations to energy use and cost estimates. | Load analysis · Energy modeling |
+| [AdigunSPs](https://adigunsps.hephzibahbehulah.com/) | Program a PLC in a ladder editor and simulate its logic offline. | PLC programming · Ladder logic |
+| [AdigunOscilloscope](https://adigunoscilloscope.hephzibahbehulah.com/) | Adjust triggering and the timebase to explore aliasing in synthetic signals. | Signal analysis · Sampling |
+| [AdigunMachineLearning](https://adigunmachinelearning.hephzibahbehulah.com/) | Fit models to synthetic data and compare predictions with held-out results. | Machine learning · Model evaluation |
+| [AdigunCyberSpace](https://adiguncyberspace.hephzibahbehulah.com/) | Practice defensive investigation with cases, labs and quizzes. | Cybersecurity · Investigation |
+| [AdigunBible](https://adigunbible.hephzibahbehulah.com/) | Read multilingual Scripture with contextual word meanings. | Multilingual publishing · Reader design |
 
-**Additional qualification listed on LinkedIn:** Sachkundiger für Blitz- und Überspannungsschutz (lightning and surge protection).
+**[Explore all 24 products](https://hephzibahbehulah.hephzibahbehulah.com/#products)** · [Source repositories](https://github.com/HephzibahBehulahHQ) · [Interactive portraits](https://hephzibahbehulah.hephzibahbehulah.com/#portrait)
 
-### ReDI School of Digital Integration
+### Loan approval study · Comparing six models
 
-Completed courses, evidenced by certificates of participation:
+In my [ReDI machine learning project](https://github.com/HephzibahBehulah/ReDI2025_ML_Isaac_Loan_Approval_Project), I compared six classifiers on an imbalanced dataset. Logistic regression reached 90.54% accuracy with 16.72% recall. XGBoost raised recall to 72.38% while accuracy fell to 78.28%. [Compare the six models](https://hephzibahbehulah.hephzibahbehulah.com/#work).
 
-| Course | Course period | Focus |
+## Education and qualifications
+
+| Dates | Institution | Study or qualification |
 | --- | --- | --- |
-| **Python Foundations** | Sep–Dec 2024 · certificate Jan 2025 | Python, OOP, files, modules, Git/GitHub and HTTP/API interaction |
-| **Data Analytics** | Mar–Jun 2025 | pandas, SQL, descriptive statistics, A/B testing, Seaborn and data storytelling |
-| **Machine Learning / AI** | Sep–Dec 2025 | Regression, classification, clustering, dimensionality reduction and model evaluation |
-| **Cybersecurity Beginners** | Sep–Dec 2026 | Networks, Linux, Windows concepts, OWASP, cryptography and defensive investigation fundamentals |
+| Feb 2025 – Feb 2026 | IU International University of Applied Sciences | Cybersecurity studies |
+| 2012 – 2019 | Kwara State Polytechnic, Nigeria | Higher National Diploma in Electrical and Electronics Engineering · Upper Credit |
+
+At IU, I developed a **research proposal** on AI in threat detection and incident response. I proposed combining quantitative and qualitative methods to examine effectiveness and ethical risks.
+
+- **Jun 2026** · Cybersecurity Fundamentals, IBM
+- **Sep 2023** · Sachkundiger für Blitz- und Überspannungsschutz, EBZ
+
+### ReDI School of Digital Integration · Hamburg
+
+Each title opens an excerpt from my certificate.
+
+| Dates | Course | Practical work |
+| --- | --- | --- |
+| Sep – Dec 2026 | [Cybersecurity Beginners](assets/credentials/cyber.png) | Explored Linux security tools, Windows logs and network defense. |
+| Sep – Dec 2025 | [Machine Learning / AI](assets/credentials/ml.png) | Compared six classifiers for loan approval in Python. |
+| Mar – Jun 2025 | [Data Analytics](assets/credentials/data.png) | Cleaned data with pandas, queried it with SQL and presented findings with Seaborn. |
+| Sep – Dec 2024 | [Python Foundations](assets/credentials/python.png) | Worked with functions, classes, files and API requests. Certificate issued Jan 2025. |
 
 <details>
-<summary><strong>Explore my workshop learning ↗</strong></summary>
+<summary><strong>Four workshops and certificates</strong></summary>
 
-| Workshop | Completed | Learning focus |
+| Date | Workshop | Focus |
 | --- | --- | --- |
-| AI for Software Engineering | October 2024 | AI adoption, Copilot and VS Code |
-| Agile Basics | October 2024 | Agile Manifesto, software development and Scrum |
-| Agile Basics II · Scrum With LEGO | November 2024 | Scrum theory and a simulated team scenario |
-| Git and GitHub Collaboration | April 2025 | Version control, pull requests, issues and collaborative workflows |
+| 4 Apr 2025 | [Git and GitHub Collaboration](assets/credentials/git.png) | Pull requests, issues and version control |
+| 22 Nov 2024 | [Agile Basics II · Scrum With LEGO](assets/credentials/scrum.png) | Team simulation |
+| 25 Oct 2024 | [Agile Basics](assets/credentials/agile.png) | Agile software development |
+| 11 Oct 2024 | [AI for Software Engineering](assets/credentials/ai-workshop.png) | Copilot and VS Code |
 
 </details>
 
-## Home lab & independent learning
+## A short introduction
 
-My current focus is **personal development and practical home-lab learning**: networking and Linux fundamentals, defensive security, Python/data experiments and electrical-system studies. I use my own projects to turn theory into something I can inspect, test and document.
+[![Watch my 20-second introduction covering electrical work, ReDI training and my loan approval project.](./media/profile-preview.gif)](./media/profile-intro.mp4)
 
-## What I bring to a project
-
-- **An electrical foundation:** practical installation, maintenance, troubleshooting and reading wiring diagrams.
-- **A data workflow:** Python and SQL, data preparation, analysis, visualization and model comparison.
-- **A collaborative approach:** Git/GitHub, clear documentation, iterative learning and practical problem-solving.
-- **A builder’s curiosity:** connecting physical systems with digital tools that people can understand and use.
-
-## Connect
-
-**[LinkedIn](https://www.linkedin.com/in/isaacoluwoleadigun/)** · **[Hephzibah Behulah](https://hephzibahbehulah.com/)** · **[My GitHub work](https://github.com/HephzibahBehulah?tab=repositories)**
-
-<p align="center"><strong>⚡ Elektroniker · 📈 Trading · 🤖 AI · ✝️ Evangelist · 🏛️ Politics</strong><br><sub>Faith · Innovation · Intelligence · Leadership</sub></p>
-
-[Try 100 interactive portrait designs](https://hephzibahbehulah.hephzibahbehulah.com/#portrait): character art, dots, pixels and ten colour palettes, with original-photo restore and local PNG download.
-
-## Inspect my certificate evidence
-
-Eight original ReDI certificate excerpts, with signatures and document footers excluded.
-
-- [Python Foundations](assets/credentials/python.png)
-- [Data Analytics](assets/credentials/data.png)
-- [Machine Learning / AI](assets/credentials/ml.png)
-- [Cybersecurity Beginners](assets/credentials/cyber.png)
-- [AI for Software Engineering · October 2024](assets/credentials/ai-workshop.png)
-- [Agile Basics · October 2024](assets/credentials/agile.png)
-- [Agile Basics II / Scrum With LEGO · November 2024](assets/credentials/scrum.png)
-- [Git and GitHub Collaboration · April 2025](assets/credentials/git.png)
-
-[Explore the interactive six-model comparison, career timeline and searchable credential gallery](https://hephzibahbehulah.hephzibahbehulah.com/).
+[Watch with captions](https://hephzibahbehulah.hephzibahbehulah.com/#intro) · [Explore 34 films](https://hephzibahbehulah.hephzibahbehulah.com/) · [Connect on LinkedIn](https://www.linkedin.com/in/isaacoluwoleadigun/) · [Hephzibah Behulah](https://hephzibahbehulah.com/)
