@@ -1,11 +1,11 @@
 <a href="https://hephzibahbehulah.hephzibahbehulah.com/"><img width="100%" src="./media/showcase/isaac.gif" alt="Isaac Oluwole Adigun · Elektroniker für Automatisierungs- und Systemtechnik · Hamburg · Enter my portfolio"></a>
 
 <p align="center">
-  <a href="https://hephzibahbehulah.com/brands/elektroniker">⚡ Elektroniker</a> ·
-  <a href="https://hephzibahbehulah.com/brands/trading">📈 Trading</a> ·
-  <a href="https://hephzibahbehulah.com/brands/ai">🤖 AI</a> ·
-  <a href="https://hephzibahbehulah.com/brands/evangelist">✝️ Evangelist</a> ·
-  <a href="https://hephzibahbehulah.com/brands/politics">🏛️ Politics</a>
+  <a href="https://hephzibahbehulah.com/brands/elektroniker">⚡&nbsp;Elektroniker</a> ·
+  <a href="https://hephzibahbehulah.com/brands/trading">📈&nbsp;Trading</a> ·
+  <a href="https://hephzibahbehulah.com/brands/ai">🤖&nbsp;AI</a> ·
+  <a href="https://hephzibahbehulah.com/brands/evangelist">✝️&nbsp;Evangelist</a> ·
+  <a href="https://hephzibahbehulah.com/brands/politics">🏛️&nbsp;Politics</a>
 </p>
 
 <p align="center">
@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  <strong><a href="./documents/Isaac-Oluwole-Adigun-CV.pdf">Lebenslauf · Deutsch · PDF</a> · <a href="./documents/Isaac-Oluwole-Adigun-Resume.pdf">Résumé · English · PDF</a> · <a href="./media/profile-intro.mp4">Profile film · MP4</a></strong><br>
-  <sub><a href="./documents/CV.md">Lebenslauf · Text</a> · <a href="./documents/Resume.md">Résumé · Text</a> · <a href="./media/profile-intro.vtt">Film captions</a></sub>
+  <strong><a href="./documents/Isaac-Oluwole-Adigun-CV.pdf">Lebenslauf&nbsp;·&nbsp;DE</a> · <a href="./documents/Isaac-Oluwole-Adigun-Resume.pdf">Résumé&nbsp;·&nbsp;EN</a> · <a href="./media/profile-intro.mp4">Film&nbsp;·&nbsp;MP4</a></strong><br>
+  <sub><a href="./documents/CV.md">Lebenslauf&nbsp;·&nbsp;Text</a> · <a href="./documents/Resume.md">Résumé&nbsp;·&nbsp;Text</a> · <a href="./media/profile-intro.vtt">Film&nbsp;captions</a></sub>
 </p>
 
 ## About me
